@@ -1,0 +1,3 @@
+# Finales de línea LF para que los archivos de Docker funcionen igual en Windows y Linux
+* text=auto eol=lf
+*.png binary

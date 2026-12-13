@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+.taste-skill/
+frontend/.taste-skill/
+*.pdf
+
+# Material personal de la exposición (no se publica)
+docs/GUIA_EXPOSICION.md
